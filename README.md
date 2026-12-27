@@ -46,3 +46,11 @@ Codex assisted with restructuring the exercise project, implementing the player 
 
 MIT. See `LICENSE` for the full text.
 
+
+## Module 9 branches
+
+- `skill-controleer`: a read-only project review skill.
+- `mcp-archief`: the quiz archive MCP server and its pinned dependencies.
+- `excalidraw`: the hosted Excalidraw MCP configuration and data-flow note.
+- `skill-spelersprofiel`: an archive-only player profile skill.
+- `skill-quiz`: a text-grounded quiz skill.
