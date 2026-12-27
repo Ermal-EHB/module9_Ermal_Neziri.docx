@@ -1,12 +1,10 @@
 {
-  "name": "quizclub-website",
-  "version": "2.0.0",
+  "name": "module9-exercises",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
-    "start": "node src/server.js",
-    "test": "node --test",
     "demo:archive": "node scripts/generate-demo-archive.js"
   }
 }
