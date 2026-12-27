@@ -1,0 +1,18 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f5f7fb; }
+body { margin: 0; }
+nav { display: flex; gap: 1.25rem; padding: 1rem max(1rem, calc((100% - 60rem)/2)); background: #14213d; }
+nav a { color: white; text-decoration: none; }
+main { max-width: 60rem; margin: 2rem auto; padding: 0 1rem; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: .65rem; border: 1px solid #d5dbe5; text-align: left; }
+th { background: #e8eef8; }
+tr.groen { background: #e4f6e8; }
+tr.rood { background: #fde9e7; }
+.winnaar { font-weight: 700; }
+form { display: flex; gap: .5rem; align-items: center; margin: 1rem 0; }
+input[type="search"] { padding: .5rem; }
+fieldset { margin: 1rem 0; border: 1px solid #c9d2e0; background: white; }
+fieldset label { display: block; padding: .25rem 0; }
+button { padding: .55rem .9rem; }
+footer { margin-top: 3rem; padding: 1rem; text-align: center; color: #46536b; }
+
